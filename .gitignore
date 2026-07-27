@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.db
+.env
+inbox/
+__pycache__
+logs
+data/

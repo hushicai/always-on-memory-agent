@@ -1,0 +1,25 @@
+{
+  "llm": {
+    "primary": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash"
+    },
+    "multimodal": {
+      "provider": "openrouter",
+      "model": "openrouter/free"
+    }
+  },
+  "db": {
+    "path": "./data/memory.db"
+  },
+  "watcher": {
+    "dir": "./inbox",
+    "pollIntervalMs": 5000
+  },
+  "consolidate": {
+    "intervalMs": 1800000
+  },
+  "server": {
+    "port": 8889
+  }
+}
